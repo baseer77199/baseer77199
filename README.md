@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Baseer Ahamed 👋
 
-<!--
-**baseer77199/baseer77199** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Developer based in Chennai, India. I build practical web and mobile applications, ERP systems, and AI-powered tools for real business workflows.
 
-Here are some ideas to get you started:
+## What I work on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌐 Web applications with **Laravel, PHP, JavaScript and MySQL**
+- 📱 Mobile applications with **Flutter / Dart**
+- 🧾 Billing, inventory and business management systems
+- 🏢 ERP modules, dashboards and workflow automation
+- 🤖 AI agents and developer tools
+
+## Tech stack
+
+**Languages:** PHP, Java, Dart, TypeScript, JavaScript, SQL  
+**Frameworks & tools:** Laravel, Flutter, React, Node.js, MySQL, Git, GitHub  
+**Currently exploring:** AI agents, LLM integrations and automation
+
+## Featured projects
+
+- **[billing-software](https://github.com/baseer77199/billing-software)** — Billing software built with TypeScript
+- **[pharma](https://github.com/baseer77199/pharma)** — Pharmacy mobile application built with Flutter
+- **[Land](https://github.com/baseer77199/Land)** — Land maintenance web application built with Laravel
+
+## Connect
+
+- GitHub: [@baseer77199](https://github.com/baseer77199)
+- Location: Chennai, India
