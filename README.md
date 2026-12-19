@@ -18,11 +18,12 @@ Software Developer based in Chennai, India. I build practical web and mobile app
 
 ## Featured projects
 
-- **[billing-software](https://github.com/baseer77199/billing-software)** — Billing software built with TypeScript
-- **[pharma](https://github.com/baseer77199/pharma)** — Pharmacy mobile application built with Flutter
+- **[billing-software](https://github.com/baseer77199/billing-software)** — Billing / POS software with medical mode, built with Next.js, TypeScript and Electron
+- **[pharma](https://github.com/baseer77199/pharma)** — Pharmacy system with a Laravel API and Flutter mobile app
 - **[Land](https://github.com/baseer77199/Land)** — Land maintenance web application built with Laravel
 
 ## Connect
 
+- LinkedIn: [baseer-ahamed](https://www.linkedin.com/in/baseer-ahamed/)
 - GitHub: [@baseer77199](https://github.com/baseer77199)
 - Location: Chennai, India
